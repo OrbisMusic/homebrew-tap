@@ -4,10 +4,10 @@ cask "orbis-music" do
   version :latest
   sha256 :no_check
 
-  url "https://github.com/vunamhung/orbis-music/releases/latest/download/Orbis-Music-macos.zip"
+  url "https://github.com/OrbisMusic/orbis/releases/latest/download/Orbis-Music-macos.zip"
   name "Orbis Music"
   desc "Audiophile music player"
-  homepage "https://github.com/vunamhung/orbis-music"
+  homepage "https://github.com/OrbisMusic/orbis"
 
   depends_on arch: :arm64
 
