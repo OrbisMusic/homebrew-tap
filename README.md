@@ -2,7 +2,7 @@
 
 ```sh
 brew update
-brew tap vunamhung/tap
-brew trust vunamhung/tap
+brew tap OrbisMusic/tap
+brew trust OrbisMusic/tap
 brew install --cask orbis-music
 ```
